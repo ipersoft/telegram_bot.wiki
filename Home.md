@@ -1,1 +1,1 @@
-Welcome to the telegram_bot wiki!
+Istruzioni per la configurazione JSON per il BOT telegram
