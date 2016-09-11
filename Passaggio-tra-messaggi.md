@@ -14,5 +14,8 @@ Ogni tasto usa la descrizione Text e il link per il prossimo messaggio ID
 
     {
         "ID":"INFO",
-        "Text":"BOT DEMO"
+        "Text":"BOT DEMO",
+        "Button":[
+                   {"Text":"Menu precedente","ID":"HOME"}
+                 ]
     }
