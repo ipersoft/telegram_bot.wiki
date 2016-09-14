@@ -1,4 +1,5 @@
 Il bot è in grado di memorizzare l'ultima posizione inviata dall'utente e rispondere con un menù specifico preconfigurato.
+I tasti con il simbolo $ fanno capire al bot di eseguire una ricerca utilizzando ID come categoria e la distanza come attivatore per l'invio del messaggio.
 
     {
         "ID":"HOME",
