@@ -3,4 +3,4 @@
 3. [Passaggio tra messaggi](https://github.com/ipersoft/telegram_bot/wiki/Passaggio-tra-messaggi)
 4. [Formattazione testo](https://github.com/ipersoft/telegram_bot/wiki/Formattazione-testo)
 5. [Invio allegati](https://github.com/ipersoft/telegram_bot/wiki/Invio-allegati)
-6. [Geolocalizzazione](https://github.com/ipersoft/telegram_bot/wiki/Risposta-ad-invio-coordinate)
+6. [Emoji](https://github.com/ipersoft/telegram_bot/wiki/Uso-emoji)
