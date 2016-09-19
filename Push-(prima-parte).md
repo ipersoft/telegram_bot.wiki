@@ -2,6 +2,11 @@ E' possibile inviare dei messaggi push divisi per categorie.
 
 Per abilitare un utente alla ricezione di una categoria bisogna creare un menu che abilita/disabilita la ricezione del canale.
 
+L'**ID** rappresenta la categoria poi usata per l'invio del messaggio push, **Enabled** abilita o disabilita la categoria per il singolo utente.
+
+"Push":{"**ID**":"demopush","**Enabled**":false}
+
+
     [
        {
           "ID":"HOME",
