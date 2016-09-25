@@ -1,6 +1,6 @@
-In questo momento si possono inviare al client immagini o documenti
+Si possono inviare al client immagini,documenti,voce, audio e video
 
-Bisogna prima caricare i files sul server telegram, basta inviare il contenuto nel bot e ricevere l'id.
+Una possibilità è caricare i files sul server telegram, inviando il contenuto nel bot e ricevere l'id.
 
     [
        {
@@ -31,5 +31,24 @@ Bisogna prima caricare i files sul server telegram, basta inviare il contenuto n
        {
           "ID":"demoaudio",
           "Audio":"XXXXXXXXXXXXX_xxxxxxxxxxxxxxxx"
+       }
+    ]
+
+
+L'altra possibilità, per ora solo per le immagini, è indicare il link.
+
+
+    [
+       {
+          "ID":"HOME",
+          "Text":"Benvenuto nel Menu del BOT",  
+          "Button":[
+             {"Text":"DEMO JPG","  ID":"demojpg"}
+        ]
+       },
+       {
+          "ID":"demojpg",
+          "Text":"Immagine demo DEMO",
+          "ImageFromURL":"http://www.sito.it/immagini.jpg"
        }
     ]
