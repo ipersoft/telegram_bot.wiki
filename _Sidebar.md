@@ -4,5 +4,6 @@
 4. [Formattazione testo](https://github.com/ipersoft/telegram_bot/wiki/Formattazione-testo)
 5. [Invio allegati](https://github.com/ipersoft/telegram_bot/wiki/Invio-allegati)
 6. [Emoji](https://github.com/ipersoft/telegram_bot/wiki/Uso-emoji)
-7. [Plugin](https://github.com/ipersoft/telegram_bot/wiki/Plugin)
-8. [Invio push](https://github.com/ipersoft/telegram_bot/wiki/Push-(prima-parte))
+7. [Funzioni speciali](https://github.com/ipersoft/telegram_bot/wiki/Funzioni-speciali)
+8. [Plugin](https://github.com/ipersoft/telegram_bot/wiki/Plugin)
+9. [Invio push](https://github.com/ipersoft/telegram_bot/wiki/Push-(prima-parte))
