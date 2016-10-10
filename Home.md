@@ -14,3 +14,9 @@ Per configurare il webhook di telegram
 
 `https://api.telegram.org/botTOKENBOT/setWebhook?url=https://www.miosito.it/hook.aspx?bot=NOMEMIOBOT`
 
+
+
+Esempio di BOT
+https://telegram.me/InfoCittaBot
+https://telegram.me/DemoIpersoft
+https://telegram.me/DesioServiziComunali_bot
