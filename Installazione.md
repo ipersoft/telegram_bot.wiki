@@ -12,3 +12,10 @@ Bisogna:
 - attivare un database Firebase (https://firebase.google.com/)
 - configurare il file admin.json per Firebase e l'invio email per i log di errore
 - configurare il file config.json con nome bot, token e percorso dove recuperare il json dei menu.
+
+
+`https://api.telegram.org/botTOKENBOT/setWebhook?url=https://www.miosito.it/hook.aspx?bot=NOMEMIOBOT`
+
+NOMEMIOBOT deve essere uguale a BOT che si trova sul config.json
+
+Con questo sistema è possibile gestire più BOT con la stessa installazione
