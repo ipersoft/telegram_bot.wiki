@@ -2,6 +2,8 @@ Si possono inviare al client immagini,documenti,voce, audio e video
 
 Una possibilità è caricare i files sul server telegram, inviando il contenuto nel bot e ricevere l'id.
 
+_Dal 3 ottobre è possibile specificare al posto dell'id, url della risorsa da inviare_
+
     [
        {
           "ID":"HOME",
