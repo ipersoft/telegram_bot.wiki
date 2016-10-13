@@ -13,6 +13,7 @@ Bisogna:
 - configurare il file admin.json per Firebase e l'invio email per i log di errore
 - configurare il file config.json con nome bot, token e percorso dove recuperare il json dei menu.
 
+Per agganciare il programma a telegram bisogna lanciare questa stringa
 
 `https://api.telegram.org/botTOKENBOT/setWebhook?url=https://www.miosito.it/hook.aspx?bot=NOMEMIOBOT`
 
