@@ -1,5 +1,5 @@
 1. [Home](https://github.com/ipersoft/telegram_bot/wiki/HOME)
-2. [Installazione](https://github.com/ipersoft/telegram_bot/wiki/Installazione)
+
 3. [Entità Messaggio](https://github.com/ipersoft/telegram_bot/wiki/Entit%C3%A0-Messaggio)
 4. [Passaggio tra messaggi](https://github.com/ipersoft/telegram_bot/wiki/Passaggio-tra-messaggi)
 5. [Formattazione testo](https://github.com/ipersoft/telegram_bot/wiki/Formattazione-testo)
